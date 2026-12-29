@@ -1,0 +1,24 @@
+SHADOWS OF THE AFTERLAND PO POLSKU
+Nieoficjalne, fanowskie spolszczenie, wersja 1.0
+
+Ta paczka działa bez internetu: spolszczenie leży w folderze "pobierz" obok programu.
+
+INSTALACJA
+1. Rozpakuj cały ZIP. Nie przenoś samego pliku exe.
+2. Zamknij grę.
+3. Uruchom Spolszczenie-Shadows-of-the-Afterland.exe i kliknij Zainstaluj.
+4. Gra powinna ruszyć po polsku. Jeśli nie, w grze wejdź w Settings, potem General,
+   i jako Language wybierz Polski.
+
+USUWANIE
+Kliknij "Usuń spolszczenie" w programie. Oryginalny plik gry wraca co do bajta.
+Potrzebna do tego kopia leży w folderze gry: kopia-oryginalu-spolszczenie.dat. Nie kasuj jej.
+Grę zawsze można też naprawić na Steamie: Właściwości > Zainstalowane pliki > Sprawdź spójność plików.
+
+AKTUALIZACJE
+Program z tej paczki bierze pliki z folderu "pobierz", więc sam nie widzi nowych wersji.
+Nowe wersje: https://github.com/dziadersgra/shadows-of-the-afterland-pl
+
+Tłumaczenie powstało z pomocą AI (Claude). Całej gry po polsku nikt jeszcze nie przeszedł.
+Projekt fanowski, niezwiązany z Aruma Studios. Potrzebna jest własna kopia gry.
+Czcionka Grand9K Pixel: Jayvee D. Enaguas, licencja CC BY-SA 3.0, dodane polskie litery.

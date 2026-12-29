@@ -1,0 +1,18 @@
+{
+  "tytul": "Shadows of the Afterland",
+  "adres": "https://raw.githubusercontent.com/dziadersgra/shadows-of-the-afterland-pl/main/pobierz/",
+  "paczka": "spolszczenie.zip",
+  "projekt": "https://github.com/dziadersgra/shadows-of-the-afterland-pl",
+  "steam": 2506100,
+  "foldery": [
+    "Shadows of the Afterland"
+  ],
+  "program": "ShadowsOfTheAfterland.exe",
+  "podfolder": "sota_win64",
+  "plikGry": "assets.dat",
+  "plikKopii": "kopia-oryginalu-spolszczenie.dat",
+  "ustawienia": "Shadows of the Afterland_full",
+  "daneProgramu": "SpolszczenieSotA",
+  "poInstalacji": "Gra powinna od razu ruszyć po polsku. Jeśli nie, w grze wejdź w Settings, potem General, i jako Language wybierz Polski.",
+  "wlasciciel": "Projekt niezwiązany z Aruma Studios. Potrzebna jest własna kopia gry."
+}
