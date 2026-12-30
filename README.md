@@ -17,9 +17,17 @@ Nieoficjalne, fanowskie spolszczenie Shadows of the Afterland na Windows. Przet�
 
 Gra powinna od razu ruszyć po polsku. Jeśli nie, wejdź w Settings → General i jako Language wybierz **Polski**.
 
-Program nie ma płatnego podpisu cyfrowego, więc Windows może ostrzec przed nieznanym wydawcą. Wtedy wybierz „Więcej informacji”, a potem „Uruchom mimo to”. Jeśli antywirus zablokuje launcher, nie wyłączaj ochrony, tylko zgłoś to w zakładce Issues.
-
 **Aktualizacje:** launcher przy każdym uruchomieniu sprawdza, czy jest nowsze spolszczenie, i pobiera je po kliknięciu „Zaktualizuj”.
+
+## Windows ostrzega przed launcherem?
+
+To może się zdarzyć. Launcher nie ma płatnego podpisu cyfrowego i mało osób go jeszcze pobrało, a przed takimi programami Windows często ostrzega z automatu, nawet gdy nie znalazł w nich niczego złego.
+
+- **Niebieskie okno „System Windows ochronił ten komputer”** albo ostrzeżenie o nieznanym wydawcy: kliknij „Więcej informacji”, a potem „Uruchom mimo to”.
+- **Przeglądarka pisze, że plik jest rzadko pobierany:** wybierz w menu pobierania zachowanie pliku.
+- **Defender podaje nazwę zagrożenia albo usuwa plik:** to już co innego. Nie wyłączaj ochrony i nie uruchamiaj pliku na siłę, tylko zgłoś to w zakładce Issues, najlepiej ze zrzutem ekranu.
+
+Pobieraj launcher tylko z tej strony. Sumy kontrolne plików są w [`pobierz/SHA256.txt`](pobierz/SHA256.txt), a cały kod programu jest tutaj do wglądu.
 
 ## Usuwanie
 
