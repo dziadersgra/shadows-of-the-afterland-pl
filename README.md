@@ -21,9 +21,9 @@ Gra powinna od razu ruszyć po polsku. Jeśli nie, wejdź w Settings → General
 
 ## Windows ostrzega przed launcherem?
 
-To może się zdarzyć. Launcher nie ma płatnego podpisu cyfrowego i mało osób go jeszcze pobrało, a przed takimi programami Windows często ostrzega z automatu, nawet gdy nie znalazł w nich niczego złego.
+To może się zdarzyć. Windows pokazuje przy launcherze „Nieznany wydawca”, bo to darmowy, fanowski program, a nie produkt zarejestrowanej firmy. Przed takimi programami często ostrzega z automatu, nawet gdy nie znalazł w nich niczego złego.
 
-- **Niebieskie okno „System Windows ochronił ten komputer”** albo ostrzeżenie o nieznanym wydawcy: kliknij „Więcej informacji”, a potem „Uruchom mimo to”.
+- **Okno z napisem „Nieznany wydawca”** albo „System Windows ochronił ten komputer”: kliknij „Więcej informacji”, a potem „Uruchom mimo to”.
 - **Przeglądarka pisze, że plik jest rzadko pobierany:** wybierz w menu pobierania zachowanie pliku.
 - **Defender podaje nazwę zagrożenia albo usuwa plik:** to już co innego. Nie wyłączaj ochrony i nie uruchamiaj pliku na siłę, tylko zgłoś to w zakładce Issues, najlepiej ze zrzutem ekranu.
 
