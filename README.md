@@ -21,7 +21,7 @@ Gra powinna od razu ruszyć po polsku. Jeśli nie, wejdź w Settings → General
 
 ## Windows ostrzega przed launcherem?
 
-To może się zdarzyć. Windows pokazuje przy launcherze „Nieznany wydawca”, bo to darmowy, fanowski program, a nie produkt zarejestrowanej firmy. Przed takimi programami często ostrzega z automatu, nawet gdy nie znalazł w nich niczego złego.
+To może się zdarzyć. Windows pokazuje przy launcherze „Nieznany wydawca”, bo to darmowy, fanowski program i jego autor nie wykupił płatnej weryfikacji wydawcy. Przed takimi programami często ostrzega z automatu, nawet gdy nie znalazł w nich niczego złego.
 
 - **Okno z napisem „Nieznany wydawca”** albo „System Windows ochronił ten komputer”: kliknij „Więcej informacji”, a potem „Uruchom mimo to”.
 - **Przeglądarka pisze, że plik jest rzadko pobierany:** wybierz w menu pobierania zachowanie pliku.
