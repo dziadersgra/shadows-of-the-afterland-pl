@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/dziadersgra/shadows-of-the-afterland-pl/raw/main/pobierz/Spolszczenie-Shadows-of-the-Afterland.exe"><img src="obrazki/pobierz-launcher.png" width="400" alt="Pobierz launcher (.exe)"></a>
-  <a href="https://github.com/dziadersgra/shadows-of-the-afterland-pl/raw/main/pobierz/Spolszczenie-Shadows-of-the-Afterland.zip"><img src="obrazki/pobierz-zip.png" width="400" alt="Pobierz ZIP: launcher ze spolszczeniem w środku"></a>
+  <a href="https://github.com/dziadersgra/shadows-of-the-afterland-pl/raw/main/pobierz/Spolszczenie-Shadows-of-the-Afterland.zip"><img src="obrazki/launcher-bez-internetu.png" width="400" alt="Launcher bez internetu (ZIP ze spolszczeniem w środku)"></a>
 </p>
 
 Nieoficjalne, fanowskie spolszczenie Shadows of the Afterland na Windows. Przetłumaczone są dialogi, przedmioty, menu, ulotka, napisy końcowe i ekrany pomocy do pada. Głosy zostają angielskie. Polski jest dodatkowym językiem, więc angielski, niemiecki i hiszpański nadal działają.
@@ -13,7 +13,7 @@ Nieoficjalne, fanowskie spolszczenie Shadows of the Afterland na Windows. Przet�
 
 **Launcher:** [pobierz launcher](https://github.com/dziadersgra/shadows-of-the-afterland-pl/raw/main/pobierz/Spolszczenie-Shadows-of-the-Afterland.exe), zamknij grę, uruchom program i kliknij „Zainstaluj”. Sam szuka gry ze Steama, a folder można też wskazać ręcznie. Spolszczenie pobiera z tej strony, więc potrzebny jest internet.
 
-**ZIP, bez internetu:** [pobierz ZIP](https://github.com/dziadersgra/shadows-of-the-afterland-pl/raw/main/pobierz/Spolszczenie-Shadows-of-the-Afterland.zip), rozpakuj go w całości i uruchom program z rozpakowanego folderu. To ten sam launcher, tylko spolszczenie ma obok siebie. Z tego powodu sam nie zobaczy nowych wersji.
+**Launcher bez internetu:** [pobierz launcher ze spolszczeniem w środku (ZIP)](https://github.com/dziadersgra/shadows-of-the-afterland-pl/raw/main/pobierz/Spolszczenie-Shadows-of-the-Afterland.zip), rozpakuj go w całości i uruchom program z rozpakowanego folderu. To ten sam launcher, tylko spolszczenie ma już obok siebie, więc niczego nie pobiera. Z tego powodu sam nie zobaczy nowych wersji.
 
 Gra powinna od razu ruszyć po polsku. Jeśli nie, wejdź w Settings → General i jako Language wybierz **Polski**.
 
